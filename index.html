@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔥 ISC PCM 2026 Tracker - Built with Brotherly Love</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f7f9fc;
+      color: #1a202c;
+      margin: 0;
+      padding: 2rem;
+    }
+    h1, h2 {
+      color: #2b6cb0;
+    }
+    .level {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      margin: 2rem 0;
+      padding: 1.5rem;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    li {
+      margin: 0.5rem 0;
+      font-size: 1rem;
+    }
+    input[type="checkbox"] {
+      transform: scale(1.4);
+      margin-right: 1rem;
+    }
+    .marks {
+      font-weight: bold;
+      color: #2f855a;
+    }
+  </style>
+</head>
+<body>
+  <h1>💯 ISC PCM 2026 Master Tracker</h1>
+  <p>Made with all the love, care & belief in you, brother 💙🔥</p>  <div class="level">
+    <h2>🔥 Level 1: Very High Yield Chapters</h2>
+    <p><span class="marks">Estimated Marks: 130+ / 220</span></p>
+    <ul>
+      <li><input type="checkbox" id="cb1" />Maths: Calculus (32 marks)</li>
+      <li><input type="checkbox" id="cb2" />Maths: Probability (13 marks)</li>
+      <li><input type="checkbox" id="cb3" />Maths: Matrices & Determinants (10 marks)</li>
+      <li><input type="checkbox" id="cb4" />Physics: Electrostatics (8 marks)</li>
+      <li><input type="checkbox" id="cb5" />Physics: Current Electricity (8 marks)</li>
+      <li><input type="checkbox" id="cb6" />Physics: Ray Optics (10 marks)</li>
+      <li><input type="checkbox" id="cb7" />Physics: Magnetism + EMI (9 marks)</li>
+      <li><input type="checkbox" id="cb8" />Chemistry: Electrochemistry (8 marks)</li>
+      <li><input type="checkbox" id="cb9" />Chemistry: p-block Elements (8 marks)</li>
+      <li><input type="checkbox" id="cb10" />Chemistry: Coordination Compounds (10 marks)</li>
+      <li><input type="checkbox" id="cb11" />Chemistry: Aldehyde, Ketone, Acids (8 marks)</li>
+    </ul>
+  </div>  <div class="level">
+    <h2>🔥 Level 2: High Yield Chapters</h2>
+    <p><span class="marks">Estimated Marks: 60–70 / 220</span></p>
+    <ul>
+      <li><input type="checkbox" id="cb12" />Maths: Vectors & 3D Geometry (11 marks)</li>
+      <li><input type="checkbox" id="cb13" />Physics: AC + Wave Optics (8 marks)</li>
+      <li><input type="checkbox" id="cb14" />Physics: Semiconductors (7 marks)</li>
+      <li><input type="checkbox" id="cb15" />Chemistry: d/f-Block Elements (5 marks)</li>
+      <li><input type="checkbox" id="cb16" />Chemistry: Chemical Kinetics (5 marks)</li>
+      <li><input type="checkbox" id="cb17" />Chemistry: Alcohols, Phenols, Ethers (5 marks)</li>
+    </ul>
+  </div>  <div class="level">
+    <h2>🧊 Level 3: Low Weight + Theoretical Chapters</h2>
+    <p><span class="marks">Estimated Marks: 20–30 / 220</span></p>
+    <ul>
+      <li><input type="checkbox" id="cb18" />Maths: Relations & Functions (10 marks)</li>
+      <li><input type="checkbox" id="cb19" />Chemistry: Biomolecules, Polymers, Everyday Chemistry (6–8 marks)</li>
+      <li><input type="checkbox" id="cb20" />Physics: EM Waves, Atoms, Nuclei (6–8 marks)</li>
+      <li><input type="checkbox" id="cb21" />Chemistry: Isolation of Elements (2 marks)</li>
+    </ul>
+  </div>  <script>
+    const checkboxIds = Array.from({ length: 21 }, (_, i) => `cb${i + 1}`);
+
+    // Load saved state
+    window.onload = () => {
+      checkboxIds.forEach(id => {
+        const cb = document.getElementById(id);
+        const saved = localStorage.getItem(id);
+        if (saved === "true") cb.checked = true;
+      });
+    };
+
+    // Save on change
+    checkboxIds.forEach(id => {
+      const cb = document.getElementById(id);
+      cb?.addEventListener('change', () => {
+        localStorage.setItem(id, cb.checked);
+      });
+    });
+  </script></body>
+</html>
